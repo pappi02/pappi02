@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="168" viewBox="0 0 495 168" role="img" aria-label="QuickLend: Loans with 2FA, signed PDF agreements and QR verification">
+<title>QuickLend: Loans with 2FA, signed PDF agreements and QR verification</title>
+<defs>
+  <linearGradient id="pquicklend-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+  <linearGradient id="pquicklend-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0F1C"/><stop offset="1" stop-color="#070A13"/></linearGradient>
+  <linearGradient id="pquicklend-edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6" stop-opacity="0"/><stop offset=".5" stop-color="#3B82F6" stop-opacity=".9"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+  <radialGradient id="pquicklend-glow" cx="100%" cy="0%" r="75%"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.33"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+  <pattern id="pquicklend-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#141C2F"/></pattern>
+</defs>
+<style>
+  .t { font-family: 'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #EEF2FA; }
+  .m { font-family: 'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8A94AB; }
+  .f { font-family: 'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #4B5672; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+  @keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-36px,18px); } }
+  @keyframes drift2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(30px,-16px); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+  /* Content is drawn statically so it shows in every viewer; only ambient decoration moves. */
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  .drift { animation: drift 16s ease-in-out infinite; }
+  .drift2 { animation: drift2 19s ease-in-out infinite; }
+  .blink { animation: blink 1.1s step-end infinite; }
+  @media (prefers-reduced-motion: reduce) { .rise, .grow, .pop, .pulse, .drift, .drift2, .blink, .draw { animation: none; } }
+</style>
+<clipPath id="pquicklend-clip"><rect width="495" height="168" rx="16"/></clipPath>
+<g clip-path="url(#pquicklend-clip)">
+  <rect width="495" height="168" fill="url(#pquicklend-card)"/>
+  <rect width="495" height="168" fill="url(#pquicklend-glow)"/>
+  <rect x="59" y="0" width="376" height="1.5" fill="url(#pquicklend-edge)"/>
+  <rect class="pop" x="24" y="24" width="48" height="48" rx="13" fill="url(#pquicklend-brand)"/>
+<text x="48" y="55" text-anchor="middle" font-family="'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Q</text>
+<g class="rise"><text x="88" y="44" class="t" font-size="17" font-weight="700" letter-spacing="-.2">QuickLend</text><text x="88" y="66" class="m" font-size="12.5">Fintech · Live</text></g>
+<text x="469" y="44" text-anchor="end" class="m" font-size="15">↗</text>
+<g class="rise" style="animation-delay:.08s"><text x="24" y="104" class="t" font-size="13.5" fill-opacity=".86">Loans with 2FA, signed PDF agreements and QR verification</text></g>
+<g class="rise" style="animation-delay:0.14s"><rect x="24" y="122" width="61" height="24" rx="12" fill="#0E1527" stroke="#243152"/><text x="55" y="138" text-anchor="middle" class="m mono" font-size="11">Django</text></g>
+<g class="rise" style="animation-delay:0.19s"><rect x="91" y="122" width="82" height="24" rx="12" fill="#0E1527" stroke="#243152"/><text x="132" y="138" text-anchor="middle" class="m mono" font-size="11">ReportLab</text></g>
+<g class="rise" style="animation-delay:0.24s"><rect x="180" y="122" width="75" height="24" rx="12" fill="#0E1527" stroke="#243152"/><text x="217" y="138" text-anchor="middle" class="m mono" font-size="11">Postgres</text></g>
+</g>
+<rect x="0.5" y="0.5" width="494" height="167" rx="16" fill="none" stroke="#1A2338"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="168" viewBox="0 0 495 168" role="img" aria-label="CUTS: Campus help-desk with real-time tickets and a knowledge base">
+<title>CUTS: Campus help-desk with real-time tickets and a knowledge base</title>
+<defs>
+  <linearGradient id="pcuts-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <linearGradient id="pcuts-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F8FC"/></linearGradient>
+  <linearGradient id="pcuts-edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB" stop-opacity="0"/><stop offset=".5" stop-color="#2563EB" stop-opacity=".9"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+  <radialGradient id="pcuts-glow" cx="100%" cy="0%" r="75%"><stop offset="0" stop-color="#7C3AED" stop-opacity="0.11"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <pattern id="pcuts-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#E9EEF6"/></pattern>
+</defs>
+<style>
+  .t { font-family: 'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0A0F1E; }
+  .m { font-family: 'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #5A6479; }
+  .f { font-family: 'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #9AA4B8; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+  @keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-36px,18px); } }
+  @keyframes drift2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(30px,-16px); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+  /* Content is drawn statically so it shows in every viewer; only ambient decoration moves. */
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  .drift { animation: drift 16s ease-in-out infinite; }
+  .drift2 { animation: drift2 19s ease-in-out infinite; }
+  .blink { animation: blink 1.1s step-end infinite; }
+  @media (prefers-reduced-motion: reduce) { .rise, .grow, .pop, .pulse, .drift, .drift2, .blink, .draw { animation: none; } }
+</style>
+<clipPath id="pcuts-clip"><rect width="495" height="168" rx="16"/></clipPath>
+<g clip-path="url(#pcuts-clip)">
+  <rect width="495" height="168" fill="url(#pcuts-card)"/>
+  <rect width="495" height="168" fill="url(#pcuts-glow)"/>
+  <rect x="59" y="0" width="376" height="1.5" fill="url(#pcuts-edge)"/>
+  <rect class="pop" x="24" y="24" width="48" height="48" rx="13" fill="url(#pcuts-brand)"/>
+<text x="48" y="55" text-anchor="middle" font-family="'Inter', 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">C</text>
+<g class="rise"><text x="88" y="44" class="t" font-size="17" font-weight="700" letter-spacing="-.2">CUTS</text><text x="88" y="66" class="m" font-size="12.5">Maseno University</text></g>
+<text x="469" y="44" text-anchor="end" class="m" font-size="15">↗</text>
+<g class="rise" style="animation-delay:.08s"><text x="24" y="104" class="t" font-size="13.5" fill-opacity=".86">Campus help-desk with real-time tickets and a knowledge base</text></g>
+<g class="rise" style="animation-delay:0.14s"><rect x="24" y="122" width="96" height="24" rx="12" fill="#F3F6FB" stroke="#CBD5E6"/><text x="72" y="138" text-anchor="middle" class="m mono" font-size="11">Django REST</text></g>
+<g class="rise" style="animation-delay:0.19s"><rect x="126" y="122" width="54" height="24" rx="12" fill="#F3F6FB" stroke="#CBD5E6"/><text x="153" y="138" text-anchor="middle" class="m mono" font-size="11">React</text></g>
+<g class="rise" style="animation-delay:0.24s"><rect x="186" y="122" width="54" height="24" rx="12" fill="#F3F6FB" stroke="#CBD5E6"/><text x="214" y="138" text-anchor="middle" class="m mono" font-size="11">Redis</text></g>
+</g>
+<rect x="0.5" y="0.5" width="494" height="167" rx="16" fill="none" stroke="#E3E8F2"/>
+</svg>
