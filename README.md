@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="David Baraka Nyongesa: IT Support & Networking, ERP User Support, Full-Stack Developer" src="./assets/header-dark.svg" width="100%" />
+    <img alt="David Baraka Nyongesa: Full-Stack Developer (Next.js & Django), IT & Networking" src="./assets/header-dark.svg" width="100%" />
   </picture>
 </a>
 
@@ -10,12 +10,12 @@
   <a href="https://david-baraka.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-david--baraka.vercel.app-1558C9?style=flat-square&labelColor=030407" /></a>&nbsp;
   <a href="mailto:daveeybaraka@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-daveeybaraka%40gmail.com-1558C9?style=flat-square&labelColor=030407" /></a>&nbsp;
   <img alt="Location" src="https://img.shields.io/badge/Based_in-Nairobi%2C_Kenya-1558C9?style=flat-square&labelColor=030407" />&nbsp;
-  <img alt="Status" src="https://img.shields.io/badge/Status-Open_to_IT_Support_roles-D4FF24?style=flat-square&labelColor=030407" />
+  <img alt="Status" src="https://img.shields.io/badge/Status-Open_to_full--stack_%26_IT_roles-D4FF24?style=flat-square&labelColor=030407" />
 </p>
 
 <br />
 
-I keep **systems, networks and people running**: fixing the laptop that won't connect, configuring the office Wi-Fi, managing who can access what in the ERP, and building the software organisations depend on. I graduated with a **BSc in Computer Technology** from Maseno University and hold the **Cisco Ethical Hacker** certification.
+I build **production web apps end to end**: Next.js and React front ends, Django and Next.js server back ends, Postgres databases, payments (M-Pesa) and deployment on Vercel. I've shipped booking systems, online shops and admin dashboards for real clients in Nairobi, and I bring a networking and security background to everything I build. **BSc Computer Technology**, Maseno University · **Cisco Ethical Hacker**.
 
 <br />
 
@@ -23,9 +23,9 @@ I keep **systems, networks and people running**: fixing the laptop that won't co
 
 | | Role | Where | When |
 |:-:|---|---|---|
+| 🚀 | **Freelance Full-Stack Developer** | Independent | 2024 – now |
 | 🌐 | **Network Technician** (part-time) | Artax Networks | 2023 – 2026 |
 | 🖥️ | **IT Support**, industrial attachment | Kibabii University | May – Jul 2025 |
-| 🚀 | **Freelance Web Developer & IT Consultant** | Independent | 2024 – now |
 | 🎓 | **BSc Computer Technology** | Maseno University | Graduated Nov 2026 |
 
 <details>
@@ -46,14 +46,14 @@ I keep **systems, networks and people running**: fixing the laptop that won't co
 <table>
   <tr>
     <td width="50%" valign="top">
+      <b>Full-stack development</b><br /><br />
+      <img src="https://skillicons.dev/icons?i=python,django,ts,react,nextjs,postgres&theme=dark&perline=6" alt="Python, Django, TypeScript, React, Next.js, PostgreSQL" /><br /><br />
+      <sub>Python/Django · TypeScript/React · Next.js · Tailwind · PostgreSQL & MySQL · REST APIs · Git & GitHub Actions · Vercel · Arduino & Raspberry Pi</sub>
+    </td>
+    <td width="50%" valign="top">
       <b>IT &amp; infrastructure</b><br /><br />
       <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,powershell,bash,docker&theme=dark&perline=6" alt="Windows, Linux, Ubuntu, PowerShell, Bash, Docker" /><br /><br />
       <sub>Helpdesk & troubleshooting · Windows deployment · Wi-Fi, routers, LAN/WAN, TCP/IP, DHCP · Cisco Packet Tracer · ERP user and access admin · Backups · 2FA, firewalls, vulnerability assessment</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Software &amp; data</b><br /><br />
-      <img src="https://skillicons.dev/icons?i=python,django,ts,react,nextjs,postgres&theme=dark&perline=6" alt="Python, Django, TypeScript, React, Next.js, PostgreSQL" /><br /><br />
-      <sub>Python/Django · TypeScript/React · Next.js · Tailwind · PostgreSQL & MySQL · REST APIs · Git & GitHub Actions · Vercel · Arduino & Raspberry Pi</sub>
     </td>
   </tr>
 </table>
@@ -85,19 +85,19 @@ I keep **systems, networks and people running**: fixing the laptop that won't co
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/pappi02/executive-hideaway"><b>The Hideaway Resort &amp; Spa</b></a><br />
-      <sub>Client · Booking site and admin with 2FA, backups and a menu system</sub><br /><br />
+      <sub>Client · Live booking site and admin with 2FA, Postgres, daily backups and a digital menu</sub><br /><br />
       <img src="https://img.shields.io/badge/Next.js-030407?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/TypeScript-030407?style=flat-square&logo=typescript" /> <img src="https://img.shields.io/badge/Postgres-030407?style=flat-square&logo=postgresql" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/pappi02/unistay"><b>UniStay</b></a><br />
-      <sub>Hostel booking with an admin panel, occupancy reports and double-booking prevention</sub><br /><br />
+      <sub>Student hostel booking with email-verified accounts, room types and a manager admin</sub><br /><br />
       <img src="https://img.shields.io/badge/Django-030407?style=flat-square&logo=django" /> <img src="https://img.shields.io/badge/Python-030407?style=flat-square&logo=python" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/pappi02/Quicklend"><b>QuickLend</b></a><br />
-      <sub>Loan management with role-based access for borrowers, officers and admins, plus two-factor login</sub><br /><br />
+      <sub>Loan management with two-factor login, signed PDF agreements and QR receipt verification</sub><br /><br />
       <img src="https://img.shields.io/badge/Django-030407?style=flat-square&logo=django" /> <img src="https://img.shields.io/badge/2FA-030407?style=flat-square&logo=authy" />
     </td>
     <td width="50%" valign="top">
